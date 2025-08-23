@@ -47,7 +47,7 @@
     border-style: dotted;
     border: 10px solid #ff0000;
     border-radius: 16px;
-    
+
     border-left-color: #0000ff;
     border-left-width: 5px;
     border-left-style: solid;
@@ -55,4 +55,26 @@
 
     border-top-left-radius: 0px;
     border-bottom-right-radius: opx;
+}
+
+.circulo {
+    /*min-width: 25px;
+    max-width: 50px;*/
+    width: 250px;
+    height: 250px;
+    border: 1px solid #088c01;
+    border-radius: 50%;
+    background: #088c01;
+    background-color: #088c01;
+    background-image: url('../Recursos/imagen.jpeg');
+    background-size: 50px;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    /*background-size: cover;
+    background-size: 50px 60px;*/
+    background-position: 12px 50px;
+    background-position-x: 0px;
+    margin: auto;
+    opacity: 0.5;
+    box-shadow: 0px 0px 10px 5px #0101d6;
 }
