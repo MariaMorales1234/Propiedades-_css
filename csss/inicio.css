@@ -19,7 +19,7 @@
     text-transform: lowercase;
     text-shadow: 0px 0px 10px #ff0000;
 
-    font-family:'Courier New', Courier, monospace;
+    font-family: 'Courier New', Courier, monospace;
     font-size: 25px;
     font-weight: bolder;
     font-style: italic;
@@ -77,4 +77,41 @@
     margin: auto;
     opacity: 0.5;
     box-shadow: 0px 0px 10px 5px #0101d6;
+}
+
+.contenido {
+    border: 2px solid #0000ff;
+    width: 80wv;
+    height: 80vh;
+    margin: auto;
+    position: relative;
+}
+
+.div1 {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #ff0000;
+    position: fixed;
+    top: 0px;
+    left: opx;
+}
+
+.div2, .div3 {
+    width: 150px;
+    height: 150px;
+    background-color: #0101d6;
+}
+
+.div2 {
+    position: absolute;
+    /*left, right, top, bottom */
+    top: 0px;
+    right: 0px;
+}
+
+.div3 {
+    background-color: #239401;
+    position: sticky;
+    top: 20px;
 }
